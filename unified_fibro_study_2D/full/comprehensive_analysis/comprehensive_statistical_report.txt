@@ -1,0 +1,103 @@
+=========================================================
+  UNIFIED CARDIAC FIBROSIS STATISTICAL REPORT
+=========================================================
+
+1. PERCOLATION THRESHOLDS (pc)
+----------------------------------------
+   Stochastic      : 0.4075
+   Compact         : 0.4972
+   Diffuse         : 0.4757
+   Interstitial    : 0.4582
+   Patchy          : 0.4143
+
+
+2. DESCRIPTIVE STATISTICS (Excluding Blocked/NaN states)
+----------------------------------------
+
+>> STOCHASTIC FIBROSIS
+                          count     mean      std   min    50%      max
+bfs_len_horiz_min_rel   794.000    1.236    0.266 1.008  1.130    2.587
+bfs_len_horiz_avg_rel   794.000    1.286    0.319 1.026  1.149    2.775
+bfs_len_vert_min_rel    793.000    1.236    0.270 1.008  1.130    2.848
+bfs_len_vert_avg_rel    793.000    1.290    0.334 1.026  1.149    2.986
+max_expansion_ratio    1800.000   11.724    4.412 2.000 13.000   18.000
+vulnerable_zones_count 1800.000  611.891 1039.084 0.000 28.000 3421.000
+udb_events_count       1800.000 2342.497 2781.249 0.000 74.500 7128.000
+cv_unblocked_fastest    794.000    0.838    0.137 0.386  0.885    0.993
+cv_unblocked_mean       794.000    0.813    0.147 0.360  0.870    0.975
+cv_blocked_fastest      794.000    0.792    0.186 0.285  0.871    0.993
+cv_blocked_mean         794.000    0.766    0.193 0.265  0.852    0.975
+
+>> COMPACT FIBROSIS
+                          count    mean     std   min     50%     max
+bfs_len_horiz_min_rel  3773.000   1.100   0.180 0.998   1.005   2.395
+bfs_len_horiz_avg_rel  3773.000   1.223   0.216 1.001   1.154   2.664
+bfs_len_vert_min_rel   3809.000   1.099   0.180 0.998   1.008   2.533
+bfs_len_vert_avg_rel   3809.000   1.224   0.218 1.002   1.152   2.694
+max_expansion_ratio    7200.000   6.038   2.046 0.000   5.500  14.000
+vulnerable_zones_count 7200.000   0.099   0.337 0.000   0.000   3.000
+udb_events_count       7200.000 236.550 182.715 0.000 220.000 881.000
+cv_unblocked_fastest   3773.000   0.927   0.114 0.418   0.995   1.003
+cv_unblocked_mean      3773.000   0.839   0.120 0.375   0.866   0.999
+cv_blocked_fastest     3773.000   0.927   0.114 0.418   0.995   1.003
+cv_blocked_mean        3773.000   0.839   0.120 0.375   0.866   0.999
+
+>> DIFFUSE FIBROSIS
+                          count     mean      std   min      50%      max
+bfs_len_horiz_min_rel  3598.000    1.169    0.202 0.998    1.097    2.860
+bfs_len_horiz_avg_rel  3598.000    1.256    0.243 1.012    1.181    3.214
+bfs_len_vert_min_rel   3585.000    1.167    0.198 0.998    1.100    2.690
+bfs_len_vert_avg_rel   3585.000    1.256    0.238 1.012    1.181    2.881
+max_expansion_ratio    7200.000   13.219    2.811 2.000   14.000   18.000
+vulnerable_zones_count 7200.000  104.103  117.694 0.000   41.000  426.000
+udb_events_count       7200.000 1626.360 1604.946 0.000 1146.000 4623.000
+cv_unblocked_fastest   3598.000    0.875    0.119 0.350    0.911    1.003
+cv_unblocked_mean      3598.000    0.820    0.128 0.311    0.847    0.988
+cv_blocked_fastest     3598.000    0.864    0.129 0.324    0.899    1.003
+cv_blocked_mean        3598.000    0.808    0.136 0.290    0.836    0.988
+
+>> INTERSTITIAL FIBROSIS
+                          count     mean      std   min     50%      max
+bfs_len_horiz_min_rel  3471.000    1.232    0.332 0.998   1.103    3.995
+bfs_len_horiz_avg_rel  3471.000    1.344    0.381 1.005   1.207    4.231
+bfs_len_vert_min_rel   3437.000    1.231    0.328 0.998   1.103    3.627
+bfs_len_vert_avg_rel   3437.000    1.340    0.373 1.006   1.204    3.661
+max_expansion_ratio    7200.000   12.746    2.452 0.000  14.000   18.000
+vulnerable_zones_count 7200.000   40.233   40.816 0.000  22.000  165.000
+udb_events_count       7200.000 1091.616 1078.068 0.000 712.000 3283.000
+cv_unblocked_fastest   3471.000    0.851    0.156 0.250   0.907    1.003
+cv_unblocked_mean      3471.000    0.788    0.162 0.236   0.829    0.995
+cv_blocked_fastest     3471.000    0.845    0.159 0.244   0.899    1.003
+cv_blocked_mean        3471.000    0.781    0.164 0.231   0.821    0.994
+
+>> PATCHY FIBROSIS
+                          count    mean     std   min     50%      max
+bfs_len_horiz_min_rel  3112.000   1.276   0.410 0.998   1.103    4.438
+bfs_len_horiz_avg_rel  3112.000   1.407   0.466 1.003   1.254    4.500
+bfs_len_vert_min_rel   3078.000   1.286   0.416 0.998   1.106    4.450
+bfs_len_vert_avg_rel   3078.000   1.422   0.484 1.004   1.257    4.623
+max_expansion_ratio    7200.000  11.509   2.360 0.000  12.000   17.000
+vulnerable_zones_count 7200.000   9.231   8.905 0.000   6.000   50.000
+udb_events_count       7200.000 592.977 599.397 0.000 337.000 2096.000
+cv_unblocked_fastest   3112.000   0.837   0.177 0.225   0.907    1.003
+cv_unblocked_mean      3112.000   0.767   0.180 0.222   0.798    0.997
+cv_blocked_fastest     3112.000   0.835   0.178 0.225   0.903    1.003
+cv_blocked_mean        3112.000   0.764   0.180 0.222   0.795    0.997
+
+
+3. STATISTICAL SIGNIFICANCE (Kruskal-Wallis H-test across Fibrosis Types)
+----------------------------------------
+Null hypothesis: Medians of all fibrosis groups are equal.
+Significance level alpha = 0.05.
+
+bfs_len_horiz_min_rel     | H-stat:  1443.17 | p-value: 3.00e-311 [***]
+bfs_len_horiz_avg_rel     | H-stat:   268.80 | p-value: 5.79e-57 [***]
+bfs_len_vert_min_rel      | H-stat:  1464.21 | p-value: 0.00e+00 [***]
+bfs_len_vert_avg_rel      | H-stat:   274.67 | p-value: 3.15e-58 [***]
+max_expansion_ratio       | H-stat: 14791.18 | p-value: 0.00e+00 [***]
+vulnerable_zones_count    | H-stat: 15291.85 | p-value: 0.00e+00 [***]
+udb_events_count          | H-stat:  1776.16 | p-value: 0.00e+00 [***]
+cv_unblocked_fastest      | H-stat:  1443.17 | p-value: 3.00e-311 [***]
+cv_unblocked_mean         | H-stat:   268.80 | p-value: 5.79e-57 [***]
+cv_blocked_fastest        | H-stat:  1598.61 | p-value: 0.00e+00 [***]
+cv_blocked_mean           | H-stat:   305.99 | p-value: 5.52e-65 [***]
